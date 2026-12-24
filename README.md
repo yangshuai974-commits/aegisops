@@ -42,7 +42,7 @@ curl -s -X POST localhost:8765/api/run -H 'Content-Type: application/json' \
        "logs":"ERROR 502 internal server error\nERROR connection pool exhausted"}'
 ```
 
-The static console in `docs/` is also deployed on GitHub Pages and runs the
+Live demo: https://yangshuai974-commits.github.io/aegisops/ — the static console in `docs/` is deployed on GitHub Pages and runs the
 same pipeline entirely in the browser (no backend, no key).
 
 ## Built-in scenarios

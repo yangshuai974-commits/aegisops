@@ -56,6 +56,6 @@ optional OpenAI-compatible LLM enrichment can be plugged in via environment
 variables without changing the safety envelope.
 
 ## Try it
-- Live demo: (GitHub Pages URL — fill in after deploy)
-- Source: (GitHub repo URL — fill in after publish)
+- Live demo: https://yangshuai974-commits.github.io/aegisops/
+- Source: https://github.com/yangshuai974-commits/aegisops
 - Demo video: (upload demo/aegisops-demo.mp4 to YouTube/Vimeo and paste link)
